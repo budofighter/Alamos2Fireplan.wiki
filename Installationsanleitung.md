@@ -1,3 +1,7 @@
+## Vorraussetzungen:
+* der MQTT Broker muss bereits installiert und funktionsfähig sein. 
+[Installation MQTT Broker](https://github.com/budofighter/Alamos2Fireplan/wiki/Mosquitto-MQTT%E2%80%90Broker-%E2%80%93-Installation-&-Konfiguration-(Windows))
+
 ## 💾 Installation
 
 1. **ZIP-Datei herunterladen und entpacken**  
